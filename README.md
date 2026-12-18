@@ -1,7 +1,7 @@
 # 230502011_NisaNurCakir_Proje3
 Nesneye Yönelik Programlama 3. proje ödevidir.
 
-E-TİCARET SİPARİŞ VE ÖDEME YÖNETİM SİSTEMİ (C++)
+E-TİCARET SİPARİŞ VE ÖDEME YÖNETİM SİSTEMİ
 
 DERLEME (VS Code)
   - Klasörü VS Code ile açın, Ctrl+Shift+B ile derleyin (.vscode/tasks.json).
@@ -10,7 +10,7 @@ DERLEME (VS Code)
   - Not: Tüm .cpp dosyaları birlikte derlenmelidir. VS Code'un tek dosya
     "Run C/C++ File" butonu sadece main.cpp'yi derlediği için hata verir.
 
-VARSAYIMLAR (ödev metninde verilmediği için seçildi, gerekirse değiştirin)
+VARSAYIMLAR
   - İndirimli fiyat = birimFiyat * (1 - indirimOranı)
   - İndirim oranları: Elektronik %10, Giyim %20, Kitap %5
       (ElektronikUrun.cpp, GiyimUrunu.cpp, Kitap.cpp içindeki INDIRIM_ORANI)
