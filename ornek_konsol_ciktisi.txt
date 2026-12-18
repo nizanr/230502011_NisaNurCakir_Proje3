@@ -1,0 +1,804 @@
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 2
+
+--- KAYITLI ÜRÜNLER ---
+No:  101 | Elektronik | Kablosuz Kulaklık      | Fiyat:   1500.00 TL | İndirimli:   1350.00 TL (%10) | Stok:  10 | Garanti: 24 ay
+No:  102 | Elektronik | Akıllı Saat            | Fiyat:   3200.00 TL | İndirimli:   2880.00 TL (%10) | Stok:   5 | Garanti: 12 ay
+No:  201 | Giyim      | Kot Ceket              | Fiyat:    900.00 TL | İndirimli:    720.00 TL (%20) | Stok:   8 | Beden: M
+No:  301 | Kitap      | Sefiller               | Fiyat:    250.00 TL | İndirimli:    237.50 TL (%5) | Stok:  20 | Yazar: Victor Hugo
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 1
+
+--- YENİ ÜRÜN EKLEME ---
+1. Elektronik Ürün
+2. Giyim Ürünü
+3. Kitap
+Ürün türü: 1
+Ürün numarası: 101
+Uyarı: 101 numaralı ürün sistemde zaten kayıtlı!
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 1
+
+--- YENİ ÜRÜN EKLEME ---
+1. Elektronik Ürün
+2. Giyim Ürünü
+3. Kitap
+Ürün türü: 1
+Ürün numarası: 103
+Ürün adı: Oyun Konsolu
+Birim fiyat (TL): -500
+Uyarı: Ürün fiyatı pozitif olmalıdır.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 1
+
+--- YENİ ÜRÜN EKLEME ---
+1. Elektronik Ürün
+2. Giyim Ürünü
+3. Kitap
+Ürün türü: 1
+Ürün numarası: 104
+Ürün adı: Tablet
+Birim fiyat (TL): 800
+Stok miktarı: -3
+Uyarı: Stok miktarı negatif olamaz.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 1
+
+--- YENİ ÜRÜN EKLEME ---
+1. Elektronik Ürün
+2. Giyim Ürünü
+3. Kitap
+Ürün türü: 2
+Ürün numarası: 201
+Uyarı: 201 numaralı ürün sistemde zaten kayıtlı!
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 1
+
+--- YENİ ÜRÜN EKLEME ---
+1. Elektronik Ürün
+2. Giyim Ürünü
+3. Kitap
+Ürün türü: 2
+Ürün numarası: 202
+Ürün adı: Mont
+Birim fiyat (TL): 1200
+Stok miktarı: 5
+Beden: L
+Ürün başarıyla eklendi.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 3
+Aranacak ürün numarası: 202
+No:  202 | Giyim      | Mont                   | Fiyat:   1200.00 TL | İndirimli:    960.00 TL (%20) | Stok:   5 | Beden: L
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 3
+Aranacak ürün numarası: 999
+Uyarı: 999 numaralı ürün bulunamadı.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 101
+Adet: 3
+3 adet Kablosuz Kulaklık sepete eklendi. (Sepetteki adet: 3)
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 301
+Adet: 2
+2 adet Sefiller sepete eklendi. (Sepetteki adet: 2)
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 101
+Adet: 2
+2 adet Kablosuz Kulaklık sepete eklendi. (Sepetteki adet: 5)
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 102
+Adet: abc
+Uyarı: Lütfen geçerli bir tam sayı giriniz.
+Adet: 0
+Uyarı: Ürün adedi pozitif bir tam sayı olmalıdır.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 102
+Adet: 9
+Uyarı: Stok yetersiz! Akıllı Saat için stok: 5, sepette: 0
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 6
+
+---------------------- ALIŞVERİŞ SEPETİ ----------------------
+[101] Kablosuz Kulaklık      (Elektronik, Garanti: 24 ay)
+      Adet: 5 | Birim: 1500.00 TL | İndirimli birim: 1350.00 TL | Ara toplam: 6750.00 TL
+[301] Sefiller               (Kitap, Yazar: Victor Hugo)
+      Adet: 2 | Birim: 250.00 TL | İndirimli birim: 237.50 TL | Ara toplam: 475.00 TL
+---------------------------------------------------------------
+SEPET TOPLAMI: 7225.00 TL
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 5
+Sepetten çıkarılacak ürün numarası: 301
+301 numaralı ürün sepetten çıkarıldı.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 6
+
+---------------------- ALIŞVERİŞ SEPETİ ----------------------
+[101] Kablosuz Kulaklık      (Elektronik, Garanti: 24 ay)
+      Adet: 5 | Birim: 1500.00 TL | İndirimli birim: 1350.00 TL | Ara toplam: 6750.00 TL
+---------------------------------------------------------------
+SEPET TOPLAMI: 6750.00 TL
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 7
+Sepet toplam tutarı (indirimli): 6750.00 TL
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 8
+Müşteri adı: Ayşe Yılmaz
+
+---------------------- ALIŞVERİŞ SEPETİ ----------------------
+[101] Kablosuz Kulaklık      (Elektronik, Garanti: 24 ay)
+      Adet: 5 | Birim: 1500.00 TL | İndirimli birim: 1350.00 TL | Ara toplam: 6750.00 TL
+---------------------------------------------------------------
+SEPET TOPLAMI: 6750.00 TL
+
+Ödeme yöntemleri:
+1. Kredi Kartı  (6750.00 TL)
+2. Havale/EFT   (6750.00 TL)
+3. Kapıda Ödeme (6800.00 TL, 50.00 TL hizmet bedeli dahil)
+Seçiminiz: 1
+Kart sahibi: Ayşe Yılmaz
+Kart numarası (16 hane): 1234
+CVV: 123
+Uyarı: Kart numarası 16 haneli olmalı ve yalnızca rakam içermelidir.
+Ödeme başarısız. Sipariş oluşturulmadı, stoklar değişmedi.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 8
+Müşteri adı: Ayşe Yılmaz
+
+---------------------- ALIŞVERİŞ SEPETİ ----------------------
+[101] Kablosuz Kulaklık      (Elektronik, Garanti: 24 ay)
+      Adet: 5 | Birim: 1500.00 TL | İndirimli birim: 1350.00 TL | Ara toplam: 6750.00 TL
+---------------------------------------------------------------
+SEPET TOPLAMI: 6750.00 TL
+
+Ödeme yöntemleri:
+1. Kredi Kartı  (6750.00 TL)
+2. Havale/EFT   (6750.00 TL)
+3. Kapıda Ödeme (6800.00 TL, 50.00 TL hizmet bedeli dahil)
+Seçiminiz: 1
+Kart sahibi: Ayşe Yılmaz
+Kart numarası (16 hane): 4543123412341234
+CVV: 123
+>> Kredi kartı ile 6750.00 TL ödeme onaylandı (**** **** **** 1234).
+=========== FATURA ===========
+Ödeme yöntemi : Kredi Kartı
+Kart          : **** **** **** 1234
+Kart sahibi   : Ayşe Yılmaz
+Toplam tutar  : 6750.00 TL
+==============================
+Sipariş başarıyla oluşturuldu. Sipariş No: 1001
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 6
+
+Alışveriş sepeti boş.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 8
+Uyarı: Boş sepet ile sipariş oluşturulamaz!
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 201
+Adet: 2
+2 adet Kot Ceket sepete eklendi. (Sepetteki adet: 2)
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 301
+Adet: 1
+1 adet Sefiller sepete eklendi. (Sepetteki adet: 1)
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 8
+Müşteri adı: Mehmet Kaya
+
+---------------------- ALIŞVERİŞ SEPETİ ----------------------
+[201] Kot Ceket              (Giyim, Beden: M)
+      Adet: 2 | Birim: 900.00 TL | İndirimli birim: 720.00 TL | Ara toplam: 1440.00 TL
+[301] Sefiller               (Kitap, Yazar: Victor Hugo)
+      Adet: 1 | Birim: 250.00 TL | İndirimli birim: 237.50 TL | Ara toplam: 237.50 TL
+---------------------------------------------------------------
+SEPET TOPLAMI: 1677.50 TL
+
+Ödeme yöntemleri:
+1. Kredi Kartı  (1677.50 TL)
+2. Havale/EFT   (1677.50 TL)
+3. Kapıda Ödeme (1727.50 TL, 50.00 TL hizmet bedeli dahil)
+Seçiminiz: 2
+Gönderen adı: Mehmet Kaya
+IBAN (TR + 24 rakam): TR120006200000000123456789
+>> TR120006200000000123456789 hesabından 1677.50 TL havale alındı.
+=========== FATURA ===========
+Ödeme yöntemi : Havale/EFT
+Gönderen      : Mehmet Kaya
+IBAN          : TR120006200000000123456789
+Toplam tutar  : 1677.50 TL
+==============================
+Sipariş başarıyla oluşturuldu. Sipariş No: 1002
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 4
+Sepete eklenecek ürün numarası: 202
+Adet: 1
+1 adet Mont sepete eklendi. (Sepetteki adet: 1)
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 8
+Müşteri adı: Zeynep Demir
+
+---------------------- ALIŞVERİŞ SEPETİ ----------------------
+[202] Mont                   (Giyim, Beden: L)
+      Adet: 1 | Birim: 1200.00 TL | İndirimli birim: 960.00 TL | Ara toplam: 960.00 TL
+---------------------------------------------------------------
+SEPET TOPLAMI: 960.00 TL
+
+Ödeme yöntemleri:
+1. Kredi Kartı  (960.00 TL)
+2. Havale/EFT   (960.00 TL)
+3. Kapıda Ödeme (1010.00 TL, 50.00 TL hizmet bedeli dahil)
+Seçiminiz: 3
+>> Kapıda ödeme seçildi. Teslimatta 1010.00 TL tahsil edilecektir (50.00 TL hizmet bedeli dahil).
+(Kapıda Ödeme için fatura teslimatta verilecektir.)
+Sipariş başarıyla oluşturuldu. Sipariş No: 1003
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 9
+
+--- TAMAMLANAN SİPARİŞLER ---
+Sipariş No: 1001 | Müşteri: Ayşe Yılmaz | Ödeme: Kredi Kartı
+   - [101] Kablosuz Kulaklık (Elektronik) x5 @ 1350.00 TL = 6750.00 TL
+   Toplam ödeme: 6750.00 TL
+Sipariş No: 1002 | Müşteri: Mehmet Kaya | Ödeme: Havale/EFT
+   - [201] Kot Ceket (Giyim) x2 @ 720.00 TL = 1440.00 TL
+   - [301] Sefiller (Kitap) x1 @ 237.50 TL = 237.50 TL
+   Toplam ödeme: 1677.50 TL
+Sipariş No: 1003 | Müşteri: Zeynep Demir | Ödeme: Kapıda Ödeme
+   - [202] Mont (Giyim) x1 @ 960.00 TL = 960.00 TL
+   Toplam ödeme: 1010.00 TL
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 12
+Fiyatı güncellenecek ürün numarası: 101
+Yeni birim fiyat (TL): 2000
+Fiyat güncellendi. (Tamamlanmış siparişler etkilenmez.)
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 9
+
+--- TAMAMLANAN SİPARİŞLER ---
+Sipariş No: 1001 | Müşteri: Ayşe Yılmaz | Ödeme: Kredi Kartı
+   - [101] Kablosuz Kulaklık (Elektronik) x5 @ 1350.00 TL = 6750.00 TL
+   Toplam ödeme: 6750.00 TL
+Sipariş No: 1002 | Müşteri: Mehmet Kaya | Ödeme: Havale/EFT
+   - [201] Kot Ceket (Giyim) x2 @ 720.00 TL = 1440.00 TL
+   - [301] Sefiller (Kitap) x1 @ 237.50 TL = 237.50 TL
+   Toplam ödeme: 1677.50 TL
+Sipariş No: 1003 | Müşteri: Zeynep Demir | Ödeme: Kapıda Ödeme
+   - [202] Mont (Giyim) x1 @ 960.00 TL = 960.00 TL
+   Toplam ödeme: 1010.00 TL
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 2
+
+--- KAYITLI ÜRÜNLER ---
+No:  101 | Elektronik | Kablosuz Kulaklık      | Fiyat:   2000.00 TL | İndirimli:   1800.00 TL (%10) | Stok:   5 | Garanti: 24 ay
+No:  102 | Elektronik | Akıllı Saat            | Fiyat:   3200.00 TL | İndirimli:   2880.00 TL (%10) | Stok:   5 | Garanti: 12 ay
+No:  201 | Giyim      | Kot Ceket              | Fiyat:    900.00 TL | İndirimli:    720.00 TL (%20) | Stok:   6 | Beden: M
+No:  301 | Kitap      | Sefiller               | Fiyat:    250.00 TL | İndirimli:    237.50 TL (%5) | Stok:  19 | Yazar: Victor Hugo
+No:  202 | Giyim      | Mont                   | Fiyat:   1200.00 TL | İndirimli:    960.00 TL (%20) | Stok:   4 | Beden: L
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 10
+Toplam tamamlanan sipariş sayısı: 3
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 11
+Toplam tahsilat tutarı: 9437.50 TL
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 15
+Uyarı: Geçersiz seçim, lütfen 0-12 arasında bir değer giriniz.
+
+========== E-TİCARET SİPARİŞ SİSTEMİ ==========
+ 1. Sisteme yeni ürün ekle
+ 2. Kayıtlı ürünleri listele
+ 3. Ürün numarasına göre ürün ara
+ 4. Sepete ürün ekle
+ 5. Sepetten ürün çıkar
+ 6. Sepeti görüntüle
+ 7. Sepet toplam tutarını hesapla
+ 8. Ödeme yöntemi seç ve sipariş oluştur
+ 9. Tamamlanan siparişleri listele
+10. Toplam sipariş sayısını görüntüle
+11. Toplam tahsilat tutarını görüntüle
+12. Ürün fiyatı güncelle
+ 0. Çıkış
+===============================================
+Seçiminiz: 0
+Programdan çıkılıyor. İyi günler!
