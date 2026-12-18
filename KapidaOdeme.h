@@ -3,7 +3,7 @@
 
 #include "Odeme.h"
 
-// Yalnızca Odeme'den türer (Faturalandirilebilir değildir)
+// Yalnızca Odeme'den türer (Faturalandirilabilir değildir)
 class KapidaOdeme : public Odeme {
 private:
     static const double HIZMET_BEDELI;   // 50 TL

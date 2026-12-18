@@ -5,7 +5,7 @@
 #include "KrediKarti.h"
 #include "Havale.h"
 #include "KapidaOdeme.h"
-#include "Faturalandirilebilir.h"
+#include "Faturalandirilabilir.h"
 #include "Yardimci.h"
 #include <iostream>
 #include <iomanip>
@@ -214,7 +214,7 @@ void Magaza::siparisOlustur() {
     }
 
     // Faturalandırılabilir ödeme yöntemleri için fatura oluştur
-    Faturalandirilebilir* fatura = dynamic_cast<Faturalandirilebilir*>(odeme);
+    Faturalandirilabilir* fatura = dynamic_cast<Faturalandirilabilir*>(odeme);
     if (fatura != nullptr)
         fatura->faturaOlustur();
     else

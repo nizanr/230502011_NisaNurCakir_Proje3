@@ -2,10 +2,10 @@
 #define KREDIKARTI_H
 
 #include "Odeme.h"
-#include "Faturalandirilebilir.h"
+#include "Faturalandirilabilir.h"
 
-// Çoklu kalıtım: hem Odeme hem Faturalandirilebilir
-class KrediKarti : public Odeme, public Faturalandirilebilir {
+// Çoklu kalıtım: hem Odeme hem Faturalandirilabilir
+class KrediKarti : public Odeme, public Faturalandirilabilir {
 private:
     std::string kartSahibi;
     std::string kartNumarasi;   // 16 haneli

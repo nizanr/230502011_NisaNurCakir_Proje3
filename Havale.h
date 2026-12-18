@@ -2,10 +2,10 @@
 #define HAVALE_H
 
 #include "Odeme.h"
-#include "Faturalandirilebilir.h"
+#include "Faturalandirilabilir.h"
 
-// Çoklu kalıtım: hem Odeme hem Faturalandirilebilir
-class Havale : public Odeme, public Faturalandirilebilir {
+// Çoklu kalıtım: hem Odeme hem Faturalandirilabilir
+class Havale : public Odeme, public Faturalandirilabilir {
 private:
     std::string gonderenAdi;
     std::string iban;   // TR + 24 rakam
